@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presensi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="presensi">
+    <div class="navbar">
+        <a href="#"><strong>Applicatin Presensi</strong></a>
+        <a href="#">Home</a>
+        <a href="#">Master Data</a>
+        <a href="#">Laporan</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+        <a href="#">Logout</a>
+    </div>
+
+    <form id="presensi">
+        <div class="container">
+            <p>Form Isi Absensi</p>
+
+            <div class="form-row">
+                <label>NIK</label>
+                <input id="nik" type="number" placeholder="Isikan NIK">
+            </div>
+
+            <div class="form-row">
+                <label>Nama</label>
+                <input id="nama" type="text" placeholder="Isikan Nama">
+            </div>
+
+            <div class="form-row">
+                <label>Jenis Kelamin</label>
+                <select id="jeniskelamin">
+                    <option value="">Pilih</option>
+                    <option>Perempuan</option>
+                    <option>Laki Laki</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <label>Hadir</label>
+                <select id="hadir">
+                    <option value="">Pilih</option>
+                    <option>Hadir</option>
+                    <option>Tidak Hadir</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <label>Keterangan</label>
+                <input id="keterangan" type="text" placeholder="Keterangan Tidak Hadir">
+            </div>
+
+            <div class="form-row">
+                <label>Jabatan</label>
+                <input id="jabatan" type="text" placeholder="Jabatan">
+            </div>
+
+            <div class="form-row">
+                <label>Jam Masuk</label>
+                <input id="jammasuk" type="time">
+            </div>
+
+            <div class="form-row">
+                <label>Jam Keluar</label>
+                <input id="jamkeluar" type="time">
+            </div>
+
+            <button class="btn-submit">Absensi</button>
+        </div>
+    </form>
+
+    <div class="data">
+        <h3 class="judul-tabel"> Data Absensi</h3>
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Nama</th>
+                    <th>Jabatan</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="body">
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
