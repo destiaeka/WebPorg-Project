@@ -1,0 +1,54 @@
+h2 {
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: column; /* supaya form, daftar, total di bawah satu sama lain */
+    width: 500px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+}
+
+.container .form p {
+    margin: 10px 0;
+}
+
+.container .form input {
+    padding: 10px;
+    width: 50%;
+    margin-left: 10px;
+}
+
+.container .form button {
+    padding: 7px 15px;
+    margin-top: 10px;
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.container .daftar {
+    margin-top: 20px;
+    padding: 10px;
+    border-top: 1px solid #ccc;
+    min-height: 100px;
+    background-color: #fff;
+}
+
+.container .daftar div {
+    padding: 5px 0;
+    border-bottom: 1px dashed #ddd;
+}
+
+.container .total {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 18px;
+    text-align: right;
+}

@@ -1,0 +1,98 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+  /* background-color: rgb(157, 204, 255); */
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(157, 204, 255);
+}
+
+.container {
+    background-color: white;
+    padding: 10px;
+    width: auto;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 150px;
+}
+
+.container .todo-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 10px;
+    background: none;
+    margin-top: 0;
+}
+
+.container .todo-header h3 {
+    font-size: 20px;
+    background: none;
+    font: bold;
+}
+
+.container .todo-header img {
+    width: 50px;
+    height: 50px;
+    background: none;
+}
+
+.input {
+    display: flex;
+    background: none;
+}
+
+.input input {
+    width: 400px;
+    height: 50px;
+    margin-top: 20px;
+    background-color: rgb(221, 221, 221);
+    border: none;
+    border-radius: 50px;
+    padding-left: 40px;
+    position: relative;
+}
+
+.input img {
+    background: none;
+    width: 48px;
+    height: 48px;
+    margin-top: 20px;
+    cursor: pointer;
+    position: absolute;
+    margin-left: 352px;
+}
+
+.todo-items li {
+  list-style: none;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  background: rgb(221, 221, 221);
+  margin-bottom: 10px;
+  border-radius: 10px;
+  font-size: 15px;
+  gap: 5px;
+}
+
+h5 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: green;
+  background: none;
+  margin: 10px;
+}
+
+.actions {
+    display: flex;
+    gap: 5px;
+}

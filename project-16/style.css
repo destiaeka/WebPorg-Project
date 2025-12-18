@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+:root {
+    background-color: rgb(97, 96, 96);
+    font-family: "Rubik", sans-serif;
+}
+
+.quiz-container {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    width: 500px;
+    height: 500px;
+    margin: 50px auto;
+}
+
+.options {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.quiz-container h2 {
+    padding-top: 30px;
+    font-size: 30px;
+    padding-left: 20px;
+    text-align: center;
+}
+
+.quiz-container .options ul{
+    text-decoration: none; 
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    cursor: pointer;
+}
+
+.quiz-container .options ul li {
+    background-color: navy;
+    margin-top: 10px;
+    color: white;
+    width: 250px;
+    height: 35px;
+    text-align: center;
+    padding-top: 10px;
+    border-radius: 5px;
+}
+

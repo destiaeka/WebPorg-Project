@@ -1,0 +1,40 @@
+.main {
+    width: 300px;  /* lebar element */
+    height: 300px;
+    padding: 20px; /* jarak content ke border (atas, bawah, kanan, kiri)*/
+    border-radius: 10px; /* biar sudut ga lancip */
+    background-color: #f0f0f0; /* background color*/
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* horizontal 0, vertical 4px, blur 6px, hitam transparan 10% */
+    margin: auto; /* biar kotak otomatis center dihalaman */
+    text-align: center; /* rata tengah */
+}
+
+.main .display {
+    font-size: 24px; /* ukuran font*/
+    margin-bottom: 15px; /* jarak bawah display ke tombol pertama*/
+    padding: 10px 10px; /* jarak content ke border, atas-bawah kanan-kiri*/
+    border-radius: 5px; /* biar ga lancip*/
+    border: 1px solid #ccc; /* garis tepi display 1px, solid abu abu*/
+    text-align: right; /* rata kanan*/
+}
+
+.main .row {
+    display: flex; /* flex container, biar bisa tersusun horizontal*/
+    justify-content: space-between; /* biar jaraknya rata*/
+    margin-bottom: 10px; /* jarak antar tombol*/
+}
+
+.main .row button {
+    width: 60px; /* ukuran tombol*/
+    height: 50px; /* ukuran tombol*/
+    border-radius: 5px; /* biar ga lincip*/
+    border: none; /* ini kaya baris buttonnya biar ga ada*/
+    background-color: #3498db; /* bg color*/
+    color: #fff; /* font color*/
+    font-size: 18px; /* ukuran font*/
+    cursor: pointer; /* kursor berubah jadi tangan (sebelumnya panah)*/
+}
+
+.main .row button:hover {
+    background-color: #2980b9; /* ketiaka kursor diarahkan warna bg rubah jadi ini*/
+}
